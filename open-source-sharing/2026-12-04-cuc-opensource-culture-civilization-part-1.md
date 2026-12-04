@@ -26,6 +26,18 @@ dark academic tone, Intellectual Visual System, art taste.
 - 每张 slide 包含：视觉隐喻 + 显示要点（3-5 条）
 - 每个抽象概念配一个生活类比
 
+## 理论注脚：《Peer Production》的四个杠杆
+> 本次讲解与 Benjamin Mako Hill / Christian Pentzold / Aaron Shaw《Peer Production》（MIT Press, 2026, ISBN 9780262055307, DOI 10.7551/mitpress/12775.001.0001）对照展开。**不逐页引用，只在四张 slide 上各挂一枚注脚**——书里的框架是解释工具，不是讲解主线；主线仍是「开源作为制度」。
+
+| 注脚挂在 | 书的框架 | 本课要落的点 |
+|---|---|---|
+| Slide 6 现代组织视角 | 自愿参与 + 随时可退出 + 模块化（granularity） | 无 KPI 不是道德优越，是**参与者保留退出权**的必然结果；模块化让「一小块」可以被一个人做完，所以不需要指派 |
+| Slide 4 Innovation commons | 网络公共品的成本结构 / 公共品 | republic of letters → GitHub 是同一件事换了载体：**信息可以被共享而不被损耗**，这才是「公地」成立的前提 |
+| Slide 8 纠缠经济 | peer production 与市场、企业、国家的**共生**，而非独立第三部门 | 「社区是独立王国」是想象；企业雇员是主要贡献者，问题不是道德化，是如何设计边界 |
+| Slide 9 激励 | 声誉与内在动机的转换 | 多巴胺/声誉/金钱三者可互转，**关键在于谁控制转换阀门**——社区一旦把转换权交给平台或采购方，文化立刻失真 |
+
+**边界提醒（讲者自用）**：书中把 peer production 同时覆盖 Wikipedia、Linux、科学共同体与 GenAI 训练数据等场景；**本课只取与开源项目直接相关的部分**，涉及 GenAI 数据劳动的段落不引入，以免偏离「开源作为制度」的主线。
+
 ---
 
 # 幻灯片大纲内容 (Slide Deck Outline)
@@ -160,6 +172,7 @@ dark academic tone, Intellectual Visual System, art taste.
     *  Adoption and Diffusion (Phase 2)
     *  Retention and Institutional Embedding (Phase 3)
   * 大学校园周边的咖啡馆/自习室
+  * **理论注脚**：republic of letters → GitHub 是同一件事换了载体——**信息可以被共享而不被损耗**，这才是「公地」在成本结构上成立的前提。
 
 ## Slide 14: 开源的前提充分条件
 * 视觉隐喻：
